@@ -17,8 +17,7 @@ conda activate golfpose
 ## Preparation
 ### Dataset
 
-Download the dataset from this [link](http://gofile.me/4RvCV/LoqF43SeV).<br>
-Please email [mhlee.cs09@nycu.edu.tw](mailto:mhlee.cs09@nycu.edu.tw) to authorize the dataset download.
+Please email [mhlee.cs09@nycu.edu.tw](mailto:mhlee.cs09@nycu.edu.tw) to request an authorized download link for the dataset.
 
 Unzip the dataset and organize it as follows:
 ```
